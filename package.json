@@ -1,0 +1,13 @@
+{
+  "name": "typescript-interview-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "demo": "node dist/04-generics/02-constraints-and-keyof.js"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}
